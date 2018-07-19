@@ -115,7 +115,7 @@
 | Param | Type | Default | Description |
 | --- | --- | --- | --- |
 | relationType | <code>string</code> |  |  |
-| element | <code>Model</code> |  | and subClass of Model |
+| element | <code>Model</code> |  | and subclass of Model |
 | [isDirected] | <code>boolean</code> | <code>false</code> |  |
 
 <a name="SpinalNode+addSimpleRelationByApp"></a>
@@ -140,7 +140,7 @@
 | Param | Type | Default | Description |
 | --- | --- | --- | --- |
 | relationType | <code>string</code> |  |  |
-| element | <code>Model</code> |  | any subClass of Model |
+| element | <code>Model</code> |  | any subclass of Model |
 | [isDirected] | <code>boolean</code> | <code>false</code> |  |
 | [asParent] | <code>boolean</code> | <code>false</code> |  |
 
@@ -154,7 +154,7 @@
 | --- | --- | --- | --- |
 | appName | <code>string</code> |  |  |
 | relationType | <code>string</code> |  |  |
-| element | <code>Model</code> |  | any subClass of Model |
+| element | <code>Model</code> |  | any subclass of Model |
 | [isDirected] | <code>boolean</code> | <code>false</code> |  |
 | [asParent] | <code>boolean</code> | <code>false</code> |  |
 
@@ -322,7 +322,7 @@ Creates an instance of SpinalNode.
 | Param | Type | Default | Description |
 | --- | --- | --- | --- |
 | name | <code>string</code> | <code>&quot;SpinalNode&quot;</code> |  |
-| element | <code>Model</code> |  | any subClass of Model |
+| element | <code>Model</code> |  | any subclass of Model |
 | relatedGraph | <code>SpinalGraph</code> |  |  |
 | relations | <code>Array.&lt;SpinalRelation&gt;</code> |  |  |
 | [name] | <code>string</code> | <code>&quot;\&quot;SpinalNode\&quot;&quot;</code> |  |
