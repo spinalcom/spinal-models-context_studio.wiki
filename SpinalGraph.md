@@ -1,50 +1,47 @@
 <a name="SpinalGraph"></a>
 
-## SpinalGraph
-The core of the interactions between the BIMElements Nodes and other Nodes(Docs, Tickets, etc ..)
-
+## SpinalGraph ⇐ <code>Model</code>
 **Kind**: global class  
+**Extends**: <code>Model</code>  
 
-* [SpinalGraph](#SpinalGraph)
-    * [new SpinalGraph([_name], [_startingNode])](#new_SpinalGraph_new)
-    * [.init()](#SpinalGraph+init)
-    * [.getNodeBydbId(_dbId)](#SpinalGraph+getNodeBydbId) ⇒
-    * [._classifyBIMElementNode(_node)](#SpinalGraph+_classifyBIMElementNode)
-    * [.getDbIdByNode(_node)](#SpinalGraph+getDbIdByNode) ⇒
-    * [.setName(_name)](#SpinalGraph+setName)
-    * [.setStartingNode(_startingNode)](#SpinalGraph+setStartingNode)
-    * [._addExternalIdNodeMappingEntry(_ElementId, _node)](#SpinalGraph+_addExternalIdNodeMappingEntry)
-    * [.addNodeAsync(_element)](#SpinalGraph+addNodeAsync) ⇒
-    * [.addNode(_element)](#SpinalGraph+addNode) ⇒
-    * [.classifyNode(_node)](#SpinalGraph+classifyNode)
-    * [.addSimpleRelationAsync(_relationType, _node, _element, [_isDirected])](#SpinalGraph+addSimpleRelationAsync) ⇒
-    * [.addSimpleRelation(relationType, node, element, [isDirected])](#SpinalGraph+addSimpleRelation) ⇒
-    * [.addSimpleRelationByApp(appName, relationType, node, element, [isDirected])](#SpinalGraph+addSimpleRelationByApp) ⇒
-    * [.addRelation(relation, appName)](#SpinalGraph+addRelation)
-    * [.addRelations(_relations)](#SpinalGraph+addRelations)
-    * [._classifyRelation(relation, appName)](#SpinalGraph+_classifyRelation)
-    * [.containsApp(appName)](#SpinalGraph+containsApp) ⇒
-    * [.isReserved(relationType)](#SpinalGraph+isReserved) ⇒
-    * [.hasReservationCredentials(relationType, appName)](#SpinalGraph+hasReservationCredentials) ⇒
-    * [._classifyRelations(relations)](#SpinalGraph+_classifyRelations)
-    * [._addNotExistingNodesFromList(_list)](#SpinalGraph+_addNotExistingNodesFromList)
-    * [._addNotExistingNodesFromRelation(_relation)](#SpinalGraph+_addNotExistingNodesFromRelation)
-    * [.getAppsByType(appType)](#SpinalGraph+getAppsByType) ⇒
-    * [.getContext(name, relationsTypesLst, [relatedGraph], startingNode)](#SpinalGraph+getContext) ⇒
-    * [.getApp(name, relationsTypesLst, [relatedSpinalGraph])](#SpinalGraph+getApp) ⇒
-    * [.getAppsNames()](#SpinalGraph+getAppsNames) ⇒
-    * [.reserveUniqueRelationType(relationType, app)](#SpinalGraph+reserveUniqueRelationType) ⇒
+* [SpinalGraph](#SpinalGraph) ⇐ <code>Model</code>
+    * [new SpinalGraph()](#new_SpinalGraph_new)
+    * _instance_
+        * [.init()](#SpinalGraph+init)
+        * [.getNodeBydbId(_dbId)](#SpinalGraph+getNodeBydbId) ⇒
+        * [._classifyBIMElementNode(_node)](#SpinalGraph+_classifyBIMElementNode)
+        * [.getDbIdByNode(_node)](#SpinalGraph+getDbIdByNode) ⇒
+        * [.setName(_name)](#SpinalGraph+setName)
+        * [.setStartingNode(_startingNode)](#SpinalGraph+setStartingNode)
+        * [._addExternalIdNodeMappingEntry(_ElementId, _node)](#SpinalGraph+_addExternalIdNodeMappingEntry)
+        * [.addNodeAsync(_element)](#SpinalGraph+addNodeAsync) ⇒
+        * [.addNode(_element)](#SpinalGraph+addNode) ⇒
+        * [.classifyNode(_node)](#SpinalGraph+classifyNode)
+        * [.addSimpleRelationAsync(_relationType, _node, _element, [_isDirected])](#SpinalGraph+addSimpleRelationAsync) ⇒
+        * [.addSimpleRelation(relationType, node, element, [isDirected])](#SpinalGraph+addSimpleRelation) ⇒
+        * [.addSimpleRelationByApp(appName, relationType, node, element, [isDirected])](#SpinalGraph+addSimpleRelationByApp) ⇒
+        * [.addRelation(relation, appName)](#SpinalGraph+addRelation)
+        * [.addRelations(_relations)](#SpinalGraph+addRelations)
+        * [._classifyRelation(relation, appName)](#SpinalGraph+_classifyRelation)
+        * [.containsApp(appName)](#SpinalGraph+containsApp) ⇒
+        * [.isReserved(relationType)](#SpinalGraph+isReserved) ⇒
+        * [.hasReservationCredentials(relationType, appName)](#SpinalGraph+hasReservationCredentials) ⇒
+        * [._classifyRelations(relations)](#SpinalGraph+_classifyRelations)
+        * [._addNotExistingNodesFromList(_list)](#SpinalGraph+_addNotExistingNodesFromList)
+        * [._addNotExistingNodesFromRelation(_relation)](#SpinalGraph+_addNotExistingNodesFromRelation)
+        * [.getAppsByType(appType)](#SpinalGraph+getAppsByType) ⇒
+        * [.getContext(name, relationsTypesLst, [relatedGraph], startingNode)](#SpinalGraph+getContext) ⇒
+        * [.getApp(name, relationsTypesLst, [relatedSpinalGraph])](#SpinalGraph+getApp) ⇒
+        * [.getAppsNames()](#SpinalGraph+getAppsNames) ⇒
+        * [.reserveUniqueRelationType(relationType, app)](#SpinalGraph+reserveUniqueRelationType) ⇒
+    * _static_
+        * [.SpinalGraph](#SpinalGraph.SpinalGraph)
+            * [new SpinalGraph([_name], [_startingNode])](#new_SpinalGraph.SpinalGraph_new)
 
 <a name="new_SpinalGraph_new"></a>
 
-### new SpinalGraph([_name], [_startingNode])
-Creates an instance of SpinalGraph.
-
-
-| Param | Type | Default |
-| --- | --- | --- |
-| [_name] | <code>string</code> | <code>&quot;t&quot;</code> | 
-| [_startingNode] | <code>Ptr</code> | <code>new Ptr(0)</code> | 
+### new SpinalGraph()
+The core of the interactions between the BIMElements Nodes and other Nodes(Docs, Tickets, etc ..)
 
 <a name="SpinalGraph+init"></a>
 
@@ -330,4 +327,19 @@ checks if the app has the right to use a reserved relation
 | --- | --- |
 | relationType | <code>string</code> | 
 | app | <code>SpinalApplication</code> | 
+
+<a name="SpinalGraph.SpinalGraph"></a>
+
+### SpinalGraph.SpinalGraph
+**Kind**: static class of [<code>SpinalGraph</code>](#SpinalGraph)  
+<a name="new_SpinalGraph.SpinalGraph_new"></a>
+
+#### new SpinalGraph([_name], [_startingNode])
+Creates an instance of SpinalGraph.
+
+
+| Param | Type | Default |
+| --- | --- | --- |
+| [_name] | <code>string</code> | <code>&quot;t&quot;</code> | 
+| [_startingNode] | <code>Ptr</code> | <code>new Ptr(0)</code> | 
 
